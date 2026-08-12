@@ -64,7 +64,7 @@
 
 **Rule:** Every named application / demo below **must** appear in the listed lesson (as the main scenario, a major section, or an explicit “تطبيق” cell). Do not substitute with unrelated toy examples (e.g. student grades) when a system/math application is specified.
 
-#### From `gemini-code-1786525502084.md`
+#### From `docs/gemini-code-1786525502084.md`
 
 | Source application | Lesson | Required deliverable |
 |--------------------|--------|----------------------|
@@ -90,7 +90,7 @@
 | شجرة التعبيرات الرياضية — أوراق = أرقام، عُقد = عمليات، حل بالاستدعاء الذاتي | **17** | Expression tree build + evaluate |
 | Binary Search Tree | **18** | Insert/search; tie back to binary search idea |
 
-#### From `plus.md` (pedagogy & demos that must be built in)
+#### From `docs/plus.md` (pedagogy & demos that must be built in)
 
 | Source requirement | Where | Required deliverable |
 |--------------------|-------|----------------------|
@@ -126,7 +126,8 @@ abdo-py/
     01_homework_solutions.ipynb
     ...
     18_homework_solutions.ipynb
-  assets/          # shared images, helper modules if needed
+  docs/            # source curriculum notes + design/plans
+  scripts/         # helper tools (RTL formatting, etc.)
   docs/superpowers/specs/   # this design
 ```
 
@@ -177,7 +178,7 @@ Mirror of homework with completed cells + brief grading notes for the parent.
 | Python Tutor (link) | Recursion, linked list pointer mental model |
 | Manim | Lessons **10, 11, 12, 15, 16, 17, 18** only. **Definition of Done:** author a Manim scene **and** a matplotlib (or step-plot) fallback in the same notebook. If Manim is not installed / fails to render, the fallback must still teach the visual idea. Lessons **01–09, 13–14** do **not** require Manim. |
 
-Shared helper pattern: optional `assets/viz.py` only if duplication becomes painful; prefer self-contained notebooks first.
+Shared helper pattern: prefer self-contained notebooks; shared tooling lives in `scripts/` only when needed.
 
 ---
 
@@ -238,8 +239,8 @@ Also create upfront: `README.md`, `requirements.txt`, folder scaffolding.
 
 Derived from:
 
-- `gemini-code-1786525502084.md` — 8-phase curriculum content **and all named applications** (see §3.1 checklist)
-- `plus.md` — notebook pedagogy, Python Tutor, swap traces, Matplotlib/NetworkX, ipywidgets 10→100_000 demo, Manim BST, Linux FS + CPU analogies, `%timeit` (see §3.1)
+- `docs/gemini-code-1786525502084.md` — 8-phase curriculum content **and all named applications** (see §3.1 checklist)
+- `docs/plus.md` — notebook pedagogy, Python Tutor, swap traces, Matplotlib/NetworkX, ipywidgets 10→100_000 demo, Manim BST, Linux FS + CPU analogies, `%timeit` (see §3.1)
 - Stakeholder decisions in design session (dual runtime, split search/sort files, composition early, HOF + stateful, hybrid homework, solutions folder)
 
 **Acceptance:** A lesson is incomplete if its §3.1 row(s) are missing from the notebook, even if the abstract topic is taught.

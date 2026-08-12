@@ -23,7 +23,8 @@
 | `lessons/XX_*.ipynb` | Teacher-guided lesson |
 | `homework/XX_homework.ipynb` | Independent practice |
 | `solutions/XX_homework_solutions.ipynb` | Parent answer key |
-| `assets/` | Optional shared images/helpers later |
+| `docs/` | Source curriculum notes + design/plans |
+| `scripts/` | Helper tools (RTL formatting) |
 | `docs/superpowers/specs/...` | Design (already written) |
 | `docs/superpowers/plans/...` | This plan |
 
